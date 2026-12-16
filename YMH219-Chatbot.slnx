@@ -1,0 +1,4 @@
+<Solution>
+  <Project Path="Chatbot.Core/Chatbot.Core.csproj" />
+  <Project Path="Chatbot.WinForms/Chatbot.WinForms.csproj" />
+</Solution>
