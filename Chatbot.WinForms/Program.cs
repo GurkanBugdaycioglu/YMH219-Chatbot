@@ -1,3 +1,5 @@
+using Chatbot.Core.Services;
+
 namespace Chatbot.WinForms;
 
 static class Program
@@ -11,6 +13,9 @@ static class Program
         // To customize application configuration such as set high DPI settings or default font,
         // see https://aka.ms/applicationconfiguration.
         ApplicationConfiguration.Initialize();
-        Application.Run(new Form1());
+        IChatService chatService = new OllamaChatService(
+            modelName: "llama3.2:1b",
+            systemPrompt: "");
+        Application.Run(new MainForm(chatService));
     }    
 }
